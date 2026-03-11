@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Apple",
+    "color": "red",
+    "in_season": true
+  },
+  {
+    "name": "Banana",
+    "color": "yellow",
+    "in_season": true
+  },
+  {
+    "name": "Mango",
+    "color": "yellow",
+    "in_season": true
+  },
+  {
+    "name": "Orange",
+    "color": "orange",
+    "in_season": false
+  },
+  {
+    "name": "Grape",
+    "color": "purple",
+    "in_season": true
+  },
+  {
+    "name": "Blueberry",
+    "color": "blue",
+    "in_season": true
+  },
+  {
+    "name": "Watermelon",
+    "color": "green",
+    "in_season": false
+  },
+  {
+    "name": "Kiwi",
+    "color": "brown",
+    "in_season": true
+  }
+]
